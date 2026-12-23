@@ -4,4 +4,4 @@
 :HL["/x27-review/_next/static/media/Helvena_Regular-s.p.27zog9b54lzhq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"journal","h":96,"c":"$Q2"}]]
-0:{"b":"-1IOs8O6uWqJ3r9PGqguL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"U9In5YjIZUQdvSqoQL2oJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
