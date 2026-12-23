@@ -1,0 +1,56 @@
+# X27 Studio
+
+> Sites web, applications et automatisations pour les entreprises à l’île Maurice. Conçus avec l’IA, guidés par 27 ans d’expérience cumulée.
+
+X27 Studio est un studio spécialisé en IA à Maurice. Nous créons des sites web, des applications et des automatisations, et nous en prenons soin, avec 27 ans d’expérience cumulée. X27 Studio est une marque de WOHO SOLUTIONS LTD.
+
+## Bonnes questions.
+
+**Que créez-vous ?** Des sites web, des applications web et mobiles, et des automatisations. Nous les relions aussi aux systèmes que vous utilisez déjà.
+
+**Qu’est-ce que l’abonnement site web ?** Nous dessinons, créons et hébergeons votre site web, puis nous en prenons soin. Vous versez un acompte pour commencer, puis un seul montant chaque mois. Parlez-nous de votre entreprise et nous vous enverrons un devis.
+
+**Comment vous servez-vous de l’IA ?** L’IA nous aide à dessiner, à écrire le code et à tester. Des personnes expérimentées préparent le travail, le vérifient et prennent chaque décision.
+
+**Pouvez-vous vous connecter à Odoo ou à Zoho ?** Oui. Nous créons des logiciels sur mesure reliés à des CRM et des ERP, dont Odoo et Zoho.
+
+**Que se passe-t-il après la mise en ligne ?** Nous pouvons héberger votre projet, le protéger et en prendre soin. Avec un abonnement site web, c’est inclus.
+
+**Combien ça coûte ?** Cela dépend de vos besoins. Parlez-nous de votre projet et nous vous enverrons un devis.
+
+## Services, Projets, Journal
+
+- [X27 Studio | Studio IA à Maurice : sites, applis, automatisations](https://x27.studio/fr/): Sites web, applications et automatisations pour les entreprises à l’île Maurice. Conçus avec l’IA, guidés par 27 ans d’expérience cumulée.
+- [Sites web, applis, automatisation et IA à Maurice](https://x27.studio/fr/services/): Sites web, boutiques en ligne, applications, automatisations, tableaux de bord, intégrations et conseil à Maurice, expliqués avec des mots simples.
+- [Création de sites web à Maurice](https://x27.studio/fr/services/websites/): Création de sites web à l’île Maurice avec WordPress, Astro et Next.js. Headless, intégration de CMS, SEO technique, audits, hébergement et suivi.
+- [Boutique en ligne et e-commerce à Maurice](https://x27.studio/fr/services/online-shops/): Boutiques en ligne pour les entreprises à Maurice, avec WooCommerce ou sur mesure. Produits, stock, commandes, paiement et livraison réunis.
+- [Application web et logiciel sur mesure à Maurice](https://x27.studio/fr/services/web-apps/): Applications web et logiciels sur mesure pour les entreprises à Maurice : réservations, stock, interventions et espaces clients, reliés à vos outils.
+- [Création d’application mobile à Maurice](https://x27.studio/fr/services/mobile-apps/): Applications mobiles pour iPhone et Android à Maurice, pour vos clients et vos équipes. Et nous vous aidons à savoir s’il vous en faut une.
+- [Automatisation et agents IA à Maurice](https://x27.studio/fr/services/automations/): Automatisations et agents IA pour les entreprises à Maurice : messages, commandes, documents et rapports. Votre équipe garde chaque décision.
+- [Tableaux de bord et rapports à Maurice](https://x27.studio/fr/services/dashboards/): Tableaux de bord pour les entreprises à Maurice. Ventes, stock, projets et équipes sur une page claire, à partir des systèmes que vous avez déjà.
+- [Intégration Odoo et Zoho à Maurice](https://x27.studio/fr/services/integrations/): Nous relions votre site, votre application et vos logiciels à des CRM et ERP comme Odoo et Zoho, à Maurice. Saisissez une fois, retrouvez partout.
+- [Conseil digital et IA à Maurice](https://x27.studio/fr/services/consultation/): Un avis clair avant de construire. X27 Studio aide les entreprises à Maurice à choisir quoi créer, avec quels outils, et où l’IA vaut la peine.
+- [Abonnement site web à Maurice](https://x27.studio/fr/website-subscription/): Un site web par abonnement à Maurice : design, création, hébergement, sécurité et suivi par une seule équipe. Un acompte, puis un montant mensuel.
+- [Réalisations : sites web et applis à Maurice](https://x27.studio/fr/work/): Les projets de X27 Studio à Maurice : boutiques en ligne, réservations, stocks, tourisme, emploi, musique. Découvrez comment chacun fonctionne.
+- [Glowtime : la beauté coréenne à Maurice](https://x27.studio/fr/work/glowtime/): Comment X27 Studio a créé la boutique en ligne Glowtime à Maurice, avec un quiz de peau, des filtres intelligents et des outils pour l’équipe.
+- [Le Bike : un magasin de vélos à Maurice](https://x27.studio/fr/work/le-bike/): Comment X27 Studio a créé le site de Le Bike à Maurice, avec la vente de vélos en ligne, la réservation d’atelier et le stock de chaque magasin.
+- [LagoonFLIGHT : survoler Maurice en hydravion](https://x27.studio/fr/work/lagoonflight/): Comment X27 Studio a créé le site de LagoonFLIGHT à Maurice, avec une page pour chaque vol en hydravion, des cartes et des demandes de vol.
+- [MyJob : un site d’emploi pensé pour Maurice](https://x27.studio/fr/work/myjob/): Comment X27 Studio a dessiné un nouveau site MyJob pour Maurice, avec un chemin clair vers l’hôtellerie, les jobs de vacances et les métiers.
+- [Annega : le site d’une chanteuse mauricienne](https://x27.studio/fr/work/annega/): Comment X27 Studio a dessiné le site d’Annega, chanteuse de Maurice, avec son album, ses photos, ses produits et ses concerts sur une page animée.
+- [Hortae : le système d’une pépinière à Maurice](https://x27.studio/fr/work/hortae/): Comment X27 Studio a créé un seul système pour Hortae, pépinière à Maurice : site web, catalogue en direct, application de stock et espace client.
+- [À propos : un studio IA à Maurice](https://x27.studio/fr/about/): Rencontrez l’équipe de X27 Studio à Maurice. Sites web, applications et automatisations, avec 27 ans d’expérience cumulée.
+- [Journal : sites web et IA à Maurice](https://x27.studio/fr/journal/): Les réponses claires de X27 Studio, à Maurice, sur les sites web, l’abonnement et l’IA : ce qui fait le prix, quelle option choisir, comment nous travaillons.
+- [Prix d’un site web à Maurice : ce qui compte](https://x27.studio/fr/journal/website-cost-mauritius/): Ce qui fait varier le prix d’un site web à Maurice : pages, fonctions, textes et photos, connexions et suivi. Et comment obtenir un devis clair.
+- [Site web : abonnement ou projet unique ?](https://x27.studio/fr/journal/website-subscription-or-single-build/): Abonnement ou projet unique ? Le paiement, le suivi du site et ce qui se passe après la mise en ligne, expliqués aux entreprises à Maurice.
+- [Comment nous avons créé ce site avec l’IA](https://x27.studio/fr/journal/how-we-built-this-website-with-ai/): Comment X27 Studio, à Maurice, a créé ce site avec l’IA : ce que l’IA a fait, ce que des personnes ont décidé et changé, et nos contrôles.
+- [Devenir partenaire à Maurice](https://x27.studio/fr/partner-with-us/): Présentez un client à X27 Studio à Maurice et touchez 30 % de commission. Pour les sociétés et les particuliers qui connaissent une entreprise à aider.
+- [Nous contacter à Maurice](https://x27.studio/fr/contact/): Contactez X27 Studio à Maurice par WhatsApp, téléphone ou e-mail, ou écrivez-nous ici. Parlez-nous de votre site, application ou automatisation.
+- [Démarrer un projet à Maurice](https://x27.studio/fr/start/): Démarrez votre site web, application ou automatisation avec X27 Studio à Maurice. Cinq questions courtes, et nous vous répondons par e-mail.
+- [Confidentialité : vos informations](https://x27.studio/fr/privacy/): Ce que X27 Studio, à Maurice, fait des informations que vous envoyez : lesquelles, pourquoi, qui nous aide, et comment les voir ou les effacer.
+- [Conditions d’utilisation du site](https://x27.studio/fr/terms/): Les conditions d’utilisation du site de X27 Studio, à Maurice : à quoi servent les pages, à qui est le contenu, et comment un projet commence.
+
+## Contact
+
+- design@x27.studio
+- +230 5 852 5757
+- WhatsApp: https://wa.me/23058525757

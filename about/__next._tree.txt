@@ -1,0 +1,9 @@
+:HL["/x27-review/_next/static/chunks/2q47vwjioxt6m.css","style"]
+:HL["/x27-review/_next/static/media/Grift_SemiBold-s.p.3s_rejnebzwdw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/x27-review/_next/static/media/Helvena_Medium-s.p.16tif17ea3lu0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/x27-review/_next/static/media/Helvena_Regular-s.p.27zog9b54lzhq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/x27-review/images/about-xavier.webp","image"]
+:HL["/x27-review/images/about-fernando.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"-1IOs8O6uWqJ3r9PGqguL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
