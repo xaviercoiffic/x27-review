@@ -22,7 +22,7 @@ X27 Studio is an AI-focused studio in Mauritius. We design, build and look after
 
 - [X27 Studio | AI studio in Mauritius for websites, apps and automations](https://x27.studio/): Websites, web apps, mobile apps and automations for businesses in Mauritius. Built with AI, led by 27 years of combined experience.
 - [Websites, apps, automations and AI in Mauritius](https://x27.studio/services/): Websites, online shops, web apps, mobile apps, automations, dashboards, integrations and advice in Mauritius, explained in simple words.
-- [Website design and development in Mauritius](https://x27.studio/services/websites/): Website design and development in Mauritius with WordPress, Astro and Next.js. Headless and CMS integration, technical SEO, audits, hosting and care.
+- [Website design and development in Mauritius](https://x27.studio/services/websites/): New websites and redesigns in WordPress, Astro or Next.js, with CMS integration, technical SEO, audits, hosting and care for businesses in Mauritius.
 - [Online shops and e-commerce in Mauritius](https://x27.studio/services/online-shops/): Online shops for businesses in Mauritius, built with WooCommerce or made for you. Products, stock, orders, payment and delivery, all in one place.
 - [Web apps and custom software in Mauritius](https://x27.studio/services/web-apps/): We design and build web apps and custom software for businesses in Mauritius: bookings, stock, jobs and client areas, linked to the tools you use.
 - [Mobile app development in Mauritius](https://x27.studio/services/mobile-apps/): We design and build mobile apps for iPhone and Android in Mauritius, for customers and for teams, and we help you decide if you need an app at all.
@@ -32,22 +32,53 @@ X27 Studio is an AI-focused studio in Mauritius. We design, build and look after
 - [Digital and AI consultation in Mauritius](https://x27.studio/services/consultation/): Clear advice before you build. X27 Studio helps businesses in Mauritius choose what to build, which tools to use and where AI is really worth it.
 - [Website subscription in Mauritius](https://x27.studio/website-subscription/): A website subscription in Mauritius: design, build, hosting, security, support and updates from one team. A deposit to start, then one monthly fee.
 - [Our work: websites, web apps and shops in Mauritius](https://x27.studio/work/): Projects by X27 Studio in Mauritius: online shops, booking and stock systems, tourism and job websites, music and more. See how each one works.
-- [Glowtime: a Korean beauty shop in Mauritius](https://x27.studio/work/glowtime/): How X27 Studio designed and built the Glowtime online shop in Mauritius, with a skin quiz, smart filters and tools for the shop team.
-- [Le Bike: a bike shop website in Mauritius](https://x27.studio/work/le-bike/): How X27 Studio designed and built the Le Bike website in Mauritius, with online bike sales, workshop booking and stock for each shop.
-- [LagoonFLIGHT: seaplane tours in Mauritius](https://x27.studio/work/lagoonflight/): How X27 Studio designed and built the LagoonFLIGHT website in Mauritius, with a page for every seaplane tour, route maps and flight requests.
-- [MyJob: a job website design for Mauritius](https://x27.studio/work/myjob/): How X27 Studio designed a new MyJob website for Mauritius, with a clear path for hotel jobs, holiday work, skilled trades and people starting out.
-- [Annega: a website for a Mauritian singer](https://x27.studio/work/annega/): How X27 Studio designed a website for Annega, a singer from Mauritius, with her album, photos, merch and live shows on one moving page.
-- [Hortae: a plant nursery system in Mauritius](https://x27.studio/work/hortae/): How X27 Studio designed and built one system for Hortae, a plant nursery in Mauritius: website, live catalogue, stock app and a space for clients.
+- [Glowtime: a Korean beauty shop in Mauritius](https://x27.studio/work/glowtime/): How X27 Studio designed and built the Glowtime online shop in Mauritius, with a skin quiz, smart filters and tools for the shop team. Status: Live.
+- [Le Bike: a bike shop website in Mauritius](https://x27.studio/work/le-bike/): How X27 Studio designed and built the Le Bike website in Mauritius, with online bike sales, workshop booking and stock for each shop. Status: Launching soon.
+- [LagoonFLIGHT: seaplane tours in Mauritius](https://x27.studio/work/lagoonflight/): How X27 Studio designed and built the LagoonFLIGHT website in Mauritius, with a page for every seaplane tour, route maps and flight requests. Status: Launching soon.
+- [MyJob: a job website design for Mauritius](https://x27.studio/work/myjob/): How X27 Studio designed a new MyJob website for Mauritius, with a clear path for hotel jobs, holiday work, skilled trades and people starting out. Status: Design and prototype.
+- [Annega: a website for a Mauritian singer](https://x27.studio/work/annega/): How X27 Studio designed a website for Annega, a singer from Mauritius, with her album, photos, merch and live shows on one moving page. Status: Launching soon.
+- [Hortae: a plant nursery system in Mauritius](https://x27.studio/work/hortae/): How X27 Studio designed and built one system for Hortae, a plant nursery in Mauritius: website, live catalogue, stock app and a space for clients. Status: Launching soon.
 - [About us, an AI-focused studio in Mauritius](https://x27.studio/about/): Meet the people behind X27 Studio in Mauritius. We design, build and look after websites, apps and automations, with 27 years of combined experience.
 - [Journal: websites and AI in Mauritius](https://x27.studio/journal/): Plain answers from X27 Studio in Mauritius about websites, subscriptions and AI. What shapes the cost, which option suits you, and how we work.
 - [What shapes website cost in Mauritius](https://x27.studio/journal/website-cost-mauritius/): What makes a website cost more or less in Mauritius: pages, features, words and photos, connections and care. And how to ask for a clear price.
-- [Website subscription or single build?](https://x27.studio/journal/website-subscription-or-single-build/): Website subscription or single build? How you pay, who looks after your website and what happens after launch, explained for businesses in Mauritius.
+- [Website subscription or single build?](https://x27.studio/journal/website-subscription-or-single-build/): How you pay, who looks after your website and what happens after launch: a plain comparison of the two options, for businesses in Mauritius.
 - [How we built this website with AI](https://x27.studio/journal/how-we-built-this-website-with-ai/): How X27 Studio in Mauritius built this website with AI: what the AI did, what people decided, what we changed, and how we check every page.
 - [Partner with us in Mauritius](https://x27.studio/partner-with-us/): Introduce a client to X27 Studio in Mauritius and earn 30% commission. For companies and individuals who know a business that needs a website or an app.
 - [Contact us in Mauritius](https://x27.studio/contact/): Contact X27 Studio in Mauritius by WhatsApp, phone or email, or write to us here. Tell us about your website, app or automation.
 - [Start a project with us in Mauritius](https://x27.studio/start/): Start your website, app or automation with X27 Studio in Mauritius. Answer five short questions about your business and we will reply by email.
 - [Privacy: how we use your details](https://x27.studio/privacy/): What X27 Studio in Mauritius does with the details you send us: what we collect, why, who helps us handle it, and how to see or delete it.
 - [Terms for using this website](https://x27.studio/terms/): The terms for using the X27 Studio website in Mauritius: what the pages are for, who owns the content, and how a project with us really begins.
+
+## Français
+
+- [X27 Studio | Studio IA à Maurice : sites, applis, automatisations](https://x27.studio/fr/)
+- [Sites web, applis, automatisation et IA à Maurice](https://x27.studio/fr/services/)
+- [Création de sites web à Maurice](https://x27.studio/fr/services/websites/)
+- [Boutique en ligne et e-commerce à Maurice](https://x27.studio/fr/services/online-shops/)
+- [Application web et logiciel sur mesure à Maurice](https://x27.studio/fr/services/web-apps/)
+- [Création d’application mobile à Maurice](https://x27.studio/fr/services/mobile-apps/)
+- [Automatisation et agents IA à Maurice](https://x27.studio/fr/services/automations/)
+- [Tableaux de bord et rapports à Maurice](https://x27.studio/fr/services/dashboards/)
+- [Intégration Odoo et Zoho à Maurice](https://x27.studio/fr/services/integrations/)
+- [Conseil digital et IA à Maurice](https://x27.studio/fr/services/consultation/)
+- [Abonnement site web à Maurice](https://x27.studio/fr/website-subscription/)
+- [Réalisations : sites web et applis à Maurice](https://x27.studio/fr/work/)
+- [Glowtime : la beauté coréenne à Maurice](https://x27.studio/fr/work/glowtime/)
+- [Le Bike : un magasin de vélos à Maurice](https://x27.studio/fr/work/le-bike/)
+- [LagoonFLIGHT : survoler Maurice en hydravion](https://x27.studio/fr/work/lagoonflight/)
+- [MyJob : un site d’emploi pensé pour Maurice](https://x27.studio/fr/work/myjob/)
+- [Annega : le site d’une chanteuse mauricienne](https://x27.studio/fr/work/annega/)
+- [Hortae : le système d’une pépinière à Maurice](https://x27.studio/fr/work/hortae/)
+- [À propos : un studio IA à Maurice](https://x27.studio/fr/about/)
+- [Journal : sites web et IA à Maurice](https://x27.studio/fr/journal/)
+- [Prix d’un site web à Maurice : ce qui compte](https://x27.studio/fr/journal/website-cost-mauritius/)
+- [Site web : abonnement ou projet unique ?](https://x27.studio/fr/journal/website-subscription-or-single-build/)
+- [Comment nous avons créé ce site avec l’IA](https://x27.studio/fr/journal/how-we-built-this-website-with-ai/)
+- [Devenir partenaire à Maurice](https://x27.studio/fr/partner-with-us/)
+- [Nous contacter à Maurice](https://x27.studio/fr/contact/)
+- [Démarrer un projet à Maurice](https://x27.studio/fr/start/)
+- [Confidentialité : vos informations](https://x27.studio/fr/privacy/)
+- [Conditions d’utilisation du site](https://x27.studio/fr/terms/)
 
 ## Contact
 
