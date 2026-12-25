@@ -8,7 +8,7 @@ X27 Studio is an AI-focused studio in Mauritius. We design, build and look after
 
 **What do you build?** Websites, web apps, mobile apps, AI agents and automations. We also connect them to the systems you already use.
 
-**What is the website subscription?** We design, build, host and look after your website. You pay a deposit to start, then one monthly fee. Tell us about your business and we will send you a price.
+**What is the website subscription?** We design, build, host and look after your website. You pay a deposit to start, then one monthly fee. Tell us about your business and we will send you a full quote.
 
 **How do you use AI?** AI helps us design, write code and test. Experienced people plan the work, check it and make every decision.
 
@@ -16,7 +16,17 @@ X27 Studio is an AI-focused studio in Mauritius. We design, build and look after
 
 **What happens after launch?** We can host your project, keep it secure and look after it. With a website subscription, this is included.
 
-**How much does it cost?** It depends on what you need. Tell us about your project and we will send you a price.
+**How much does it cost?** It depends on what you need. Our service pages show starting prices. Tell us about your project and we will send you a full quote.
+
+## Starting prices
+
+- Websites: From Rs 27,000 + VAT
+- Website subscription: From Rs 2,700 a month + VAT
+- Online shops: From Rs 150,000 + VAT
+- Custom web apps: From Rs 75,000 + VAT
+- Mobile apps: From Rs 150,000 + VAT
+- Automations: From Rs 27,000 + VAT
+- AI agents and workflows: From Rs 45,000 + VAT
 
 ## Services, Work, Journal
 
