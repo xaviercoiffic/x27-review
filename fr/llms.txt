@@ -1,12 +1,12 @@
 # X27 Studio
 
-> Sites web, applications et automatisations pour les entreprises à l’île Maurice. Conçus avec l’IA, guidés par 27 ans d’expérience cumulée.
+> Agents IA, sites web, applications et automatisations pour les entreprises à l’île Maurice. Conçus avec l’IA, guidés par 27 ans d’expérience cumulée.
 
-X27 Studio est un studio spécialisé en IA à Maurice. Nous créons des sites web, des applications et des automatisations, et nous en prenons soin, avec 27 ans d’expérience cumulée. X27 Studio est une marque de WOHO SOLUTIONS LTD.
+X27 Studio est un studio spécialisé en IA à Maurice. Nous créons des sites web, des applications, des automatisations et des agents IA, et nous en prenons soin, avec 27 ans d’expérience cumulée. X27 Studio est une marque de WOHO SOLUTIONS LTD.
 
 ## Bonnes questions.
 
-**Que créez-vous ?** Des sites web, des applications web et mobiles, et des automatisations. Nous les relions aussi aux systèmes que vous utilisez déjà.
+**Que créez-vous ?** Des sites web, des applications web et mobiles, des agents IA et des automatisations. Nous les relions aussi aux systèmes que vous utilisez déjà.
 
 **Qu’est-ce que l’abonnement site web ?** Nous dessinons, créons et hébergeons votre site web, puis nous en prenons soin. Vous versez un acompte pour commencer, puis un seul montant chaque mois. Parlez-nous de votre entreprise et nous vous enverrons un devis.
 
@@ -20,13 +20,14 @@ X27 Studio est un studio spécialisé en IA à Maurice. Nous créons des sites w
 
 ## Services, Projets, Journal
 
-- [X27 Studio | Studio IA à Maurice : sites, applis, automatisations](https://x27.studio/fr/): Sites web, applications et automatisations pour les entreprises à l’île Maurice. Conçus avec l’IA, guidés par 27 ans d’expérience cumulée.
-- [Sites web, applis, automatisation et IA à Maurice](https://x27.studio/fr/services/): Sites web, boutiques en ligne, applications, automatisations, tableaux de bord, intégrations et conseil à Maurice, expliqués avec des mots simples.
+- [X27 Studio | Studio IA à Maurice : sites, applis, automatisations](https://x27.studio/fr/): Agents IA, sites web, applications et automatisations pour les entreprises à l’île Maurice. Conçus avec l’IA, guidés par 27 ans d’expérience cumulée.
+- [Sites web, applis, automatisation et IA à Maurice](https://x27.studio/fr/services/): Agents IA, sites web, boutiques en ligne, applications, automatisations, tableaux de bord et intégrations à Maurice, avec des mots simples.
+- [Agents IA et workflows IA à Maurice](https://x27.studio/fr/services/ai/): X27 Studio met l’IA en place dans les entreprises à Maurice : agents, workflows et orchestration, montrés étape par étape. Votre équipe garde la main.
 - [Création de sites web à Maurice](https://x27.studio/fr/services/websites/): Nouveaux sites et refontes avec WordPress, Astro ou Next.js : intégration de CMS, SEO technique, audits, hébergement et suivi, à l’île Maurice.
 - [Boutique en ligne et e-commerce à Maurice](https://x27.studio/fr/services/online-shops/): Boutiques en ligne pour les entreprises à Maurice, avec WooCommerce ou sur mesure. Produits, stock, commandes, paiement et livraison réunis.
 - [Application web et logiciel sur mesure à Maurice](https://x27.studio/fr/services/web-apps/): Applications web et logiciels sur mesure pour les entreprises à Maurice : réservations, stock, interventions et espaces clients, reliés à vos outils.
 - [Création d’application mobile à Maurice](https://x27.studio/fr/services/mobile-apps/): Applications mobiles pour iPhone et Android à Maurice, pour vos clients et vos équipes. Et nous vous aidons à savoir s’il vous en faut une.
-- [Automatisation et agents IA à Maurice](https://x27.studio/fr/services/automations/): Automatisations et agents IA pour les entreprises à Maurice : messages, commandes, documents et rapports. Votre équipe garde chaque décision.
+- [Automatisation pour entreprises à Maurice](https://x27.studio/fr/services/automations/): Des automatisations pour les entreprises à Maurice : messages, commandes, documents et rapports. Votre équipe garde chaque décision.
 - [Tableaux de bord et rapports à Maurice](https://x27.studio/fr/services/dashboards/): Tableaux de bord pour les entreprises à Maurice. Ventes, stock, projets et équipes sur une page claire, à partir des systèmes que vous avez déjà.
 - [Intégration Odoo et Zoho à Maurice](https://x27.studio/fr/services/integrations/): Nous relions votre site, votre application et vos logiciels à des CRM et ERP comme Odoo et Zoho, à Maurice. Saisissez une fois, retrouvez partout.
 - [Conseil digital et IA à Maurice](https://x27.studio/fr/services/consultation/): Un avis clair avant de construire. X27 Studio aide les entreprises à Maurice à choisir quoi créer, avec quels outils, et où l’IA vaut la peine.

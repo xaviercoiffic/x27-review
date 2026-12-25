@@ -1,8 +1,8 @@
-:HL["/x27-review/_next/static/chunks/315iis3ufevyl.css","style"]
+:HL["/x27-review/_next/static/chunks/1_m3cu00t9b2i.css","style"]
 :HL["/x27-review/_next/static/media/Grift_SemiBold-s.p.3s_rejnebzwdw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Helvena_Medium-s.p.16tif17ea3lu0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Helvena_Regular-s.p.27zog9b54lzhq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"website-subscription-or-single-build","s":["feed.xml"]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"journal","h":262208,"c":"$Q2"}]]
-0:{"b":"LfJveaNrK3UXBZrWG-2Vm","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"DcwOa-1rYpqD2WGCPTUtg","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

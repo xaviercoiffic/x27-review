@@ -1,12 +1,12 @@
 # X27 Studio
 
-> Websites, web apps, mobile apps and automations for businesses in Mauritius. Built with AI, led by 27 years of combined experience.
+> AI agents, websites, web apps, mobile apps and automations for businesses in Mauritius. Built with AI, led by 27 years of combined experience.
 
-X27 Studio is an AI-focused studio in Mauritius. We design, build and look after websites, apps and automations, with 27 years of combined experience. X27 Studio is a brand of WOHO SOLUTIONS LTD.
+X27 Studio is an AI-focused studio in Mauritius. We design, build and look after websites, apps, automations and AI agents, with 27 years of combined experience. X27 Studio is a brand of WOHO SOLUTIONS LTD.
 
 ## Good questions.
 
-**What do you build?** Websites, web apps, mobile apps and automations. We also connect them to the systems you already use.
+**What do you build?** Websites, web apps, mobile apps, AI agents and automations. We also connect them to the systems you already use.
 
 **What is the website subscription?** We design, build, host and look after your website. You pay a deposit to start, then one monthly fee. Tell us about your business and we will send you a price.
 
@@ -20,13 +20,14 @@ X27 Studio is an AI-focused studio in Mauritius. We design, build and look after
 
 ## Services, Work, Journal
 
-- [X27 Studio | AI studio in Mauritius for websites, apps and automations](https://x27.studio/): Websites, web apps, mobile apps and automations for businesses in Mauritius. Built with AI, led by 27 years of combined experience.
-- [Websites, apps, automations and AI in Mauritius](https://x27.studio/services/): Websites, online shops, web apps, mobile apps, automations, dashboards, integrations and advice in Mauritius, explained in simple words.
+- [X27 Studio | AI studio in Mauritius for websites, apps and automations](https://x27.studio/): AI agents, websites, web apps, mobile apps and automations for businesses in Mauritius. Built with AI, led by 27 years of combined experience.
+- [Websites, apps, automations and AI in Mauritius](https://x27.studio/services/): AI agents, websites, online shops, web apps, mobile apps, automations, dashboards and integrations in Mauritius, explained in simple words.
+- [AI agents and AI workflows in Mauritius](https://x27.studio/services/ai/): X27 Studio sets up AI for businesses in Mauritius: AI agents, workflows and orchestration, shown step by step, with your team in charge.
 - [Website design and development in Mauritius](https://x27.studio/services/websites/): New websites and redesigns in WordPress, Astro or Next.js, with CMS integration, technical SEO, audits, hosting and care for businesses in Mauritius.
 - [Online shops and e-commerce in Mauritius](https://x27.studio/services/online-shops/): Online shops for businesses in Mauritius, built with WooCommerce or made for you. Products, stock, orders, payment and delivery, all in one place.
 - [Web apps and custom software in Mauritius](https://x27.studio/services/web-apps/): We design and build web apps and custom software for businesses in Mauritius: bookings, stock, jobs and client areas, linked to the tools you use.
 - [Mobile app development in Mauritius](https://x27.studio/services/mobile-apps/): We design and build mobile apps for iPhone and Android in Mauritius, for customers and for teams, and we help you decide if you need an app at all.
-- [AI automation and AI agents in Mauritius](https://x27.studio/services/automations/): We build automations and AI agents for businesses in Mauritius: messages, orders, documents and reports, with your team in control of every decision.
+- [Business automation in Mauritius](https://x27.studio/services/automations/): We build automations for businesses in Mauritius: messages, orders, documents and reports, with your team in control of every decision.
 - [Business dashboards and reports in Mauritius](https://x27.studio/services/dashboards/): We build dashboards for businesses in Mauritius. Sales, stock, projects and teams on one clear page, using the systems and files you already have.
 - [Odoo and Zoho integration in Mauritius](https://x27.studio/services/integrations/): We connect your website, app and custom software to CRMs and ERPs like Odoo and Zoho, for businesses in Mauritius. Enter it once, find it everywhere.
 - [Digital and AI consultation in Mauritius](https://x27.studio/services/consultation/): Clear advice before you build. X27 Studio helps businesses in Mauritius choose what to build, which tools to use and where AI is really worth it.
@@ -53,11 +54,12 @@ X27 Studio is an AI-focused studio in Mauritius. We design, build and look after
 
 - [X27 Studio | Studio IA à Maurice : sites, applis, automatisations](https://x27.studio/fr/)
 - [Sites web, applis, automatisation et IA à Maurice](https://x27.studio/fr/services/)
+- [Agents IA et workflows IA à Maurice](https://x27.studio/fr/services/ai/)
 - [Création de sites web à Maurice](https://x27.studio/fr/services/websites/)
 - [Boutique en ligne et e-commerce à Maurice](https://x27.studio/fr/services/online-shops/)
 - [Application web et logiciel sur mesure à Maurice](https://x27.studio/fr/services/web-apps/)
 - [Création d’application mobile à Maurice](https://x27.studio/fr/services/mobile-apps/)
-- [Automatisation et agents IA à Maurice](https://x27.studio/fr/services/automations/)
+- [Automatisation pour entreprises à Maurice](https://x27.studio/fr/services/automations/)
 - [Tableaux de bord et rapports à Maurice](https://x27.studio/fr/services/dashboards/)
 - [Intégration Odoo et Zoho à Maurice](https://x27.studio/fr/services/integrations/)
 - [Conseil digital et IA à Maurice](https://x27.studio/fr/services/consultation/)
