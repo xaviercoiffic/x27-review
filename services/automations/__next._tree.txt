@@ -1,8 +1,8 @@
-:HL["/x27-review/_next/static/chunks/2xfntsf6q3eq1.css","style"]
+:HL["/x27-review/_next/static/chunks/35i9cp5djyh8s.css","style"]
 :HL["/x27-review/_next/static/media/Grift_SemiBold-s.p.3s_rejnebzwdw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Helvena_Medium-s.p.16tif17ea3lu0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Helvena_Regular-s.p.27zog9b54lzhq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"automations","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"services","h":64,"c":"$Q2"}]]
-0:{"b":"tX6ftuw1MmtQ9elqY9QTQ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"LXYbL_Tpucz8zdftcgCbT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
