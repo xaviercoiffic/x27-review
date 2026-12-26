@@ -1,11 +1,9 @@
-:HL["/x27-review/fr/_next/static/chunks/35i9cp5djyh8s.css","style"]
+:HL["/x27-review/fr/_next/static/chunks/40jc4-q-4f2j1.css","style"]
+:HL["/x27-review/fr/_next/static/media/Grift_Bold-s.p.1yiji60v2hs_n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/fr/_next/static/media/Grift_SemiBold-s.p.3s_rejnebzwdw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/fr/_next/static/media/Helvena_Medium-s.p.16tif17ea3lu0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/fr/_next/static/media/Helvena_Regular-s.p.27zog9b54lzhq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/x27-review/work/annega-scene-1920.webp","image",{"imageSrcSet":"/x27-review/work/annega-scene-960.webp 960w, /x27-review/work/annega-scene-1920.webp 1920w","imageSizes":"(width >= 1024px) 100vw, 180vw","fetchPriority":"high"}]
-:HL["/x27-review/work/annega-website-desktop-1600.webp","image",{"imageSrcSet":"/x27-review/work/annega-website-desktop-800.webp 800w, /x27-review/work/annega-website-desktop-1600.webp 1600w","imageSizes":"(width >= 1024px) 80vw, 92vw"}]
-:HL["/x27-review/work/annega-website-phone-500.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"annega","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":262208,"c":"$Q2"}]]
-0:{"b":"frLSFQ8sZ4XgP6jYdHArQ","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"-mltbIQVvA8xTYgARpQi9","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

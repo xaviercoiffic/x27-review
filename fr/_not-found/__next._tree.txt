@@ -1,4 +1,4 @@
-:HL["/x27-review/fr/_next/static/chunks/35i9cp5djyh8s.css","style"]
+:HL["/x27-review/fr/_next/static/chunks/40jc4-q-4f2j1.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"frLSFQ8sZ4XgP6jYdHArQ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"-mltbIQVvA8xTYgARpQi9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,9 +1,8 @@
-:HL["/x27-review/_next/static/chunks/35i9cp5djyh8s.css","style"]
+:HL["/x27-review/_next/static/chunks/40jc4-q-4f2j1.css","style"]
+:HL["/x27-review/_next/static/media/Grift_Bold-s.p.1yiji60v2hs_n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Grift_SemiBold-s.p.3s_rejnebzwdw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Helvena_Medium-s.p.16tif17ea3lu0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/x27-review/_next/static/media/Helvena_Regular-s.p.27zog9b54lzhq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/x27-review/images/wide-ai.webp","image"]
-:HL["/x27-review/images/card-websites.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"services","h":64,"c":"$Q2"}]]
-0:{"b":"LXYbL_Tpucz8zdftcgCbT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"iPdIdLEyxybOgma1JXhkp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
